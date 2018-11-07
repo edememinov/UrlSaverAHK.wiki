@@ -1,0 +1,1 @@
+Do not save too many tabs in one session but rather devide them over a few session. This will prevent from the ahk slowing down the computer when reopening the session
